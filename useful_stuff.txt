@@ -1,0 +1,35 @@
+ROADMAP
+
+capisco → pianifico → baseline → test → fix → robustezza → review → consegna
+
+comprendere bene la consegna
+costruire una baseline funzionante
+verificarla
+renderla robusta
+documentarla
+consegnarla senza errori
+
+DA CAPIRE
+Come si consegna?
+Che file vengono valutati?
+C'è un comando ufficiale di run/test?
+Serve browser?
+Serve GitHub?
+Ci sono vincoli su librerie/API?
+Cosa misura l'evaluator automatico?
+
+COSA VALUTARE
+Si avvia?
+Produce l'output richiesto?
+Posso verificarlo?
+
+SUL FINALE
+chiedi edge case, test nascosti probabili e review finale. Se la challenge tratta documenti, utenti, prompt, agenti o LLM, allora aggiungi difese contro input malevoli/prompt injection. Se invece è parsing dati o web app semplice, fai solo input validation e output validation.
+
+Negli ultimi 30-45 minuti: niente grandi refactor. Solo fix bloccanti, README, istruzioni, output e consegna
+
+COSA EVITARE
+- non pianificare
+- overengineering -> usa solo se serve davvero
+- non verificare manualmente
+- impanicarmi se Codex sbaglia -> chiedo root cause, fix minimo oppure apro nuovo thread
